@@ -20,7 +20,7 @@ const AUTH_KEY = "zerdali-admin";
 
 /* Demo credentials — displayed on the login screen. */
 export const DEMO_EMAIL = "admin@zerdali.dz";
-export const DEMO_PASSWORD = "zerdali2026";
+export const DEMO_PASSWORD = "zerdali";
 
 export default function AdminLayout() {
   const { t, otherLangLabel, toggleLang, isRTL } = useLanguage();

@@ -25,7 +25,7 @@ npm run preview
 | `/panier` | Cart table + checkout form → creates a real order in the store |
 | `/a-propos` | Story, values, stats, opening hours, contact |
 | `/contact` | Contact form → writes into the admin inbox |
-| `/admin` | **Mock dashboard** — demo login: `admin@zerdali.dz` / `zerdali2026` |
+| `/admin` | **Mock dashboard** — demo login: `admin@zerdali.dz` / `zerdali` |
 | `/admin/produits` | Products table + modal editor — create / edit / delete |
 | `/admin/messages` | Inbox with filters, detail pane, status toggle, reply |
 | `/admin/commandes` | Orders with status changes and expandable item lists |
@@ -49,7 +49,7 @@ product added in the admin appears instantly in the shop, a message sent from
 Open `/admin` and use:
 
 - **Email:** `admin@zerdali.dz`
-- **Password:** `zerdali2026`
+- **Password:** `zerdali`
 
 The credentials are printed in a blue card on the login screen, with a button
 that fills them for you. Auth is just a flag in `localStorage`
